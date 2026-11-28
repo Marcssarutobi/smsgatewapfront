@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Smartphone, Github, Twitter, Linkedin, ShieldCheck, Mail } from 'lucide-react';
+import { Github, Twitter, Linkedin, ShieldCheck, Mail } from 'lucide-react';
 
 export function Footer() {
   return (
@@ -10,9 +10,7 @@ export function Footer() {
           {/* Col 1: Brand & Tagline */}
           <div className="lg:col-span-2 space-y-4">
             <Link to="/" className="flex items-center gap-2.5 font-bold text-white">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-600 text-white shadow-md shadow-indigo-600/30">
-                <Smartphone className="h-5 w-5" />
-              </div>
+              <img src="/brand/symbole-blanc.svg" alt="" className="h-10 w-10" />
               <div className="flex flex-col">
                 <span className="text-lg font-bold leading-tight text-white">SMS Gateway</span>
                 <span className="text-[10px] font-medium text-indigo-400 tracking-wider uppercase">Android SaaS</span>

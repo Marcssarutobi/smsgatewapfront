@@ -302,15 +302,15 @@ function GoogleAnalyticsTab() {
                   <AreaChart data={analytics.by_date ?? []}>
                     <defs>
                       <linearGradient id="sessionsGradient" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="5%" stopColor="#4F46E5" stopOpacity={0.3} />
-                        <stop offset="95%" stopColor="#4F46E5" stopOpacity={0} />
+                        <stop offset="5%" stopColor="#0A5C63" stopOpacity={0.3} />
+                        <stop offset="95%" stopColor="#0A5C63" stopOpacity={0} />
                       </linearGradient>
                     </defs>
                     <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
                     <XAxis dataKey="date" tickFormatter={formatGaDate} tick={{ fontSize: 12 }} />
                     <YAxis tick={{ fontSize: 12 }} allowDecimals={false} />
                     <Tooltip labelFormatter={formatGaDate} />
-                    <Area type="monotone" dataKey="sessions" stroke="#4F46E5" fill="url(#sessionsGradient)" name="Sessions" />
+                    <Area type="monotone" dataKey="sessions" stroke="#0A5C63" fill="url(#sessionsGradient)" name="Sessions" />
                   </AreaChart>
                 </ResponsiveContainer>
               </div>

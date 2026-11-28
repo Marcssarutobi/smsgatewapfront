@@ -1,24 +1,47 @@
 @import "tailwindcss";
 
+/* Charte SMS Gateway : les classes "indigo" portent désormais l'échelle Pétrole. */
+@theme {
+  --color-indigo-50: #EEF7F6;
+  --color-indigo-100: #D8ECEB;
+  --color-indigo-200: #B3D9D8;
+  --color-indigo-300: #82BEBE;
+  --color-indigo-400: #4A9EA0;
+  --color-indigo-500: #167C83;
+  --color-indigo-600: #0A5C63;
+  --color-indigo-700: #084B51;
+  --color-indigo-800: #073D42;
+  --color-indigo-900: #063236;
+  --color-indigo-950: #0C2428;
+  --color-slate-50: #F2F6F5;
+  --color-slate-900: #0C2428;
+  --color-impulsion: #FFB224;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Space Grotesk', 'Inter', sans-serif;
+}
+
 @layer base {
   :root {
-    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   }
 
   html {
     font-family: var(--font-sans);
     scroll-behavior: smooth;
-    color: #0f172a;
-    background-color: #f8fafc;
+    color: #0C2428;
+    background-color: #F2F6F5;
   }
 
   body {
     font-family: var(--font-sans);
-    background-color: #f8fafc;
-    color: #0f172a;
+    background-color: #F2F6F5;
+    color: #0C2428;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-display);
   }
 
   code, kbd, samp, pre {
@@ -34,7 +57,7 @@
 }
 
 .editorial-shadow {
-  box-shadow: 0 10px 30px -10px rgba(79, 70, 229, 0.12), 0 4px 6px -2px rgba(15, 23, 42, 0.03);
+  box-shadow: 0 10px 30px -10px rgba(10, 92, 99, 0.12), 0 4px 6px -2px rgba(15, 23, 42, 0.03);
 }
 
 .editorial-card {

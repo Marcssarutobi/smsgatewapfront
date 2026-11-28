@@ -113,7 +113,7 @@ export function WorldVisitorsMap({ data }: { data: CountryVisitor[] }) {
                     onMouseLeave={() => setHovered(null)}
                     style={{
                       default: { fill: colorFor(count), stroke: '#e2e8f0', strokeWidth: 0.5, outline: 'none' },
-                      hover: { fill: count ? '#4f46e5' : '#f1f5f9', stroke: '#e2e8f0', strokeWidth: 0.5, outline: 'none' },
+                      hover: { fill: count ? '#0A5C63' : '#f1f5f9', stroke: '#e2e8f0', strokeWidth: 0.5, outline: 'none' },
                       pressed: { outline: 'none' },
                     }}
                   />

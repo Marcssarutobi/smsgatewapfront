@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Smartphone, Menu, X, ArrowRight, LayoutDashboard, Download } from 'lucide-react';
+import { Menu, X, ArrowRight, LayoutDashboard, Download } from 'lucide-react';
 import { Button } from './ui/button';
 
 export function Header() {
@@ -17,9 +17,7 @@ export function Header() {
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         {/* Logo */}
         <Link to="/" className="flex items-center gap-2.5 font-bold text-slate-900 group">
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-600 text-white shadow-md shadow-indigo-600/20 group-hover:bg-indigo-700 transition-colors">
-            <Smartphone className="h-5 w-5" />
-          </div>
+          <img src="/brand/symbole.svg" alt="" className="h-10 w-10" />
           <div className="flex flex-col">
             <span className="text-base font-bold leading-tight tracking-tight text-slate-900">SMS Gateway</span>
             <span className="text-[10px] font-medium text-indigo-600 tracking-wider uppercase">Android SaaS</span>

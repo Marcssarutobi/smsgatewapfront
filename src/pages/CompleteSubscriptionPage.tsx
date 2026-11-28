@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Smartphone } from 'lucide-react';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '../components/ui/card';
 import { ChannelDurationSelector } from '../components/ChannelDurationSelector';
 import { useCheckoutSubscribe } from '@/hook/features/useSubscribe';
@@ -75,9 +74,7 @@ export function CompleteSubscriptionPage() {
       <div className="w-full max-w-lg space-y-6">
         <div className="text-center space-y-2">
           <Link to="/" className="inline-flex items-center gap-2.5 font-bold text-slate-900">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-600 text-white shadow-md shadow-indigo-600/20">
-              <Smartphone className="h-5 w-5" />
-            </div>
+            <img src="/brand/symbole.svg" alt="" className="h-10 w-10" />
             <span className="text-xl font-bold tracking-tight">SMS Gateway</span>
           </Link>
           <h1 className="text-2xl font-bold text-slate-900">Finalisez votre abonnement {plan.name}</h1>

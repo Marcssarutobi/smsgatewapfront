@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
-import { Smartphone, Mail, Lock, User, ArrowRight, ShieldCheck } from 'lucide-react';
+import { Mail, Lock, User, ArrowRight, ShieldCheck } from 'lucide-react';
 import { Button } from '../components/ui/button';
 import { Input } from '../components/ui/input';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from '../components/ui/card';
@@ -85,9 +85,7 @@ export function RegisterPage() {
       <div className="w-full max-w-md space-y-6">
         <div className="text-center space-y-2">
           <Link to="/" className="inline-flex items-center gap-2.5 font-bold text-slate-900">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-600 text-white shadow-md shadow-indigo-600/20">
-              <Smartphone className="h-5 w-5" />
-            </div>
+            <img src="/brand/symbole.svg" alt="" className="h-10 w-10" />
             <span className="text-xl font-bold tracking-tight">SMS Gateway</span>
           </Link>
           <h1 className="text-2xl font-bold text-slate-900">Créer votre compte gratuit</h1>

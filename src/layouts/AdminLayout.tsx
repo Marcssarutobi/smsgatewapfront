@@ -104,9 +104,7 @@ export function AdminLayout({ children }: { children: React.ReactNode }) {
           {/* Sidebar Header */}
           <div className="flex h-16 items-center justify-between px-6 border-b border-slate-800">
             <Link to="/admin" className="flex items-center gap-2.5 font-bold text-white">
-              <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-indigo-600 text-white shadow-md shadow-indigo-500/20">
-                <Smartphone className="h-5 w-5" />
-              </div>
+              <img src="/brand/symbole-blanc.svg" alt="" className="h-9 w-9" />
               <div className="flex flex-col">
                 <span className="text-sm font-bold leading-none text-white">SMS Gateway</span>
                 <span className="text-[10px] font-medium text-indigo-400">Espace Admin</span>
